@@ -79,9 +79,10 @@ should not exceed 2 kgs, cost of the device should not exceed Rs.4000,size of th
 |3.The device detects the garbage.                   |
 |4.The device collects the garbage.                  |
 |5.The device stores the garbage.                    |
+|6.The device should dump the garbage.               |
 
 -----------------------------------------------------------------------------------------------------------
 
 Revised Problem Definition:-
 "Design a device for cleaning the garbage's from the lake,The device should be Reliable,Affordable and 
-should not exceed 2 kgs, cost of the device should not exceed Rs.4000,size of the device should be 1 feet,the device should detect,collect,store and clean the garbage from the lake".
+should not exceed 2 kgs, cost of the device should not exceed Rs.4000,size of the device should be 1 feet,the device should detect,collect,store,dump and clean the garbage from the lake".
