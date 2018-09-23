@@ -10,12 +10,13 @@
 
 ![](https://user-images.githubusercontent.com/42770966/45929517-9e6d3680-bf70-11e8-8647-46f3366b7f6e.png)
 
-Problem Definition
+**Problem Definition**
 "Design a device for cleaning the garbage's from the lake,the device should be reliable, affordable and should not exceed 2 kg's, cost of the device should not exceed Rs.4000,size of the device should be 1 feet,the device should detect,collect,dump and clean the garbage from the lake."
 
 **Use case**
 >_chart_
  ![use case](https://user-images.githubusercontent.com/42810118/45914888-cffada80-be68-11e8-89c0-6b2972379629.PNG)
+
 **Functional structure**
 
 |use case|sub function|
@@ -32,7 +33,8 @@ Problem Definition
 ||2.store the garbage|
 |Dump the garbage|1.carrying the garbage|
 ||2.Throwing the garbage|
-Concept 1
+
+**Concept 1**
 * the device is controlled by Bluetooth controller.
 * the device mves by the action of motor and uses net to collect the garbage.
 * the device detects the garbage through light sensor, it collects everything that comes in front of it.
@@ -41,7 +43,7 @@ Concept 1
 
 
 
-concept 2
+**concept 2**
 * the device is controlled through WiFi controller.
 * the devices moves through steam combustion engine.
 * it uses touch sensor to detect the garbage.
@@ -49,7 +51,7 @@ concept 2
 
 
 
-concept 3
+**concept 3**
 *the device is controlled radio waved remote controller
 *the device is uses motor for its movement.
 *the device detects the garbage using touch sensor
@@ -58,17 +60,21 @@ concept 3
 
 
 
-concept 4
+**concept 4**
 * the device is controlled with IR rays.
 *the device moves with the help of an fuel engine.
 * the device collects the garbage using a robotic hand.
 *the device dumps the garbage using a conveyor belt.
 
+**Conceptual design 1**:
 ![](https://user-images.githubusercontent.com/42770966/45929240-649a3100-bf6c-11e8-8841-e508f992a8bf.png)
 
+**Conceptual design 2**:
 ![img-20180923-wa0006 1](https://user-images.githubusercontent.com/42770807/45928479-f6507100-bf61-11e8-96e2-829ee0fb07b1.jpg)
 
+**Conceptual design 3**:
 ![](https://user-images.githubusercontent.com/42770966/45929345-f22a5080-bf6d-11e8-94b7-12f3d8692758.png)
 
+**Conceptual design 4**:
 ![](https://user-images.githubusercontent.com/42770966/45929414-dd01f180-bf6e-11e8-947e-b0e449908d01.png)
 
