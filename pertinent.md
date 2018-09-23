@@ -68,6 +68,7 @@ A number of observations are described below
 A group of 4 mechanical engineers and a guide designed a floating boat which cleans the surface waste. They found it essential to clean the surface water of water bodies. It is a Bluetooth controlled device which can be used to clean local and small water bodies. It consisted of Trash Tank, Scooper, Propeller, Propulsion, and Bluetooth Controller.
 
 ![](http://www.kscst.iisc.ernet.in/spp/40_series/SPP40S/01_Seminar%20Projects/090_40S_BE_1897.pdf)
+![](https://user-images.githubusercontent.com/42770807/45927959-745c4a00-bf59-11e8-9036-3dc931bf655c.PNG)
  
                                                             Figure 4 lake cleaning machine
 Methodology: The system consists of a floating device which consists of rectangular floating structure, the floating is provided with polyethylene foam placed at the bottom which can float the entire structure more flexibly while navigating through water. It will have a trash tank on the top of it which is placed at the center in order to balance the weight; the trash tank 
