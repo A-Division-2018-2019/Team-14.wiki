@@ -33,7 +33,15 @@
 ||2.store the garbage|
 |Dump the garbage|1.carrying the garbage|
 ||2.Throwing the garbage|
+**Morphological chart**
 
+|Function|mean 1|mean 2|mean 3|mean 4|
+|---|---|---|---|---|
+|control|Through Bluetooth|Through WiFi|Through remote|IR radiation|
+|Movement|Motor|Steam engine|Fuel engine|
+|Detect|Light sensor|visual|Touch sensor|Camera|
+|Collect|Net|Blades|Robotic arms|Shaft|
+|Dump|Hydraulic mechanism|Manually|conveyor belt|
 **Concept 1**
 * the device is controlled by Bluetooth controller.
 * the device mves by the action of motor and uses net to collect the garbage.
