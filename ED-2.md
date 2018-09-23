@@ -11,8 +11,8 @@ Problem Definition
 
 **Use case**
 >_chart_
-
- ![use case](https://user-images.githubusercontent.com/42810118/45914888-cffada80-be68-11e8-89c0-6b2972379629.PNG)
+|use case|sub function|
+|---|---| ![use case](https://user-images.githubusercontent.com/42810118/45914888-cffada80-be68-11e8-89c0-6b2972379629.PNG)
 
 Concept 1
 * the device is controlled by Bluetooth controller.
