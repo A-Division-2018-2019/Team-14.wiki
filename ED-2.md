@@ -6,16 +6,28 @@
 |Command(data)|Motion of robot|
 | (material)|Garbage collected(material)|
 ![](https://user-images.githubusercontent.com/42770966/45928631-40d2ed00-bf64-11e8-943e-1b5a122089ef.png)
-![](https://user-images.githubusercontent.com/42770966/45929047-12f0a700-bf6a-11e8-813d-218f03090590.png)
 Problem Definition
 "Design a device for cleaning the garbage's from the lake,the device should be reliable, affordable and should not exceed 2 kg's, cost of the device should not exceed Rs.4000,size of the device should be 1 feet,the device should detect,collect,dump and clean the garbage from the lake."
 
 **Use case**
 >_chart_
  ![use case](https://user-images.githubusercontent.com/42810118/45914888-cffada80-be68-11e8-89c0-6b2972379629.PNG)
+**Functional structure**
+
 |use case|sub function|
 |---|---|
-|start|1.on 2.connecting devices|
+|start|1.on|
+||2.connecting devices|
+|Movement of Robot|1.set the command|
+||2. Implement the command|
+||3.Moving in a right path|
+|Detect the garbage|1.Emit the signal|
+||2.Receive the signal|
+||3.Display the signal|
+|collect the garbage|1.Lifting the garbage|
+||2.store the garbage|
+|Dump the garbage|1.carrying the garbage|
+||2.Throwing the garbage|
 Concept 1
 * the device is controlled by Bluetooth controller.
 * the device mves by the action of motor and uses net to collect the garbage.
