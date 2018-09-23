@@ -5,6 +5,8 @@
 |Electricity(Energy)|Mechanical Work|
 |Command(data)|Motion of robot|
 | (material)|Garbage collected(material)|
+Problem Definition
+"Design a device for cleaning the garbage's from the lake,the device should be reliable, affordable and should not exceed 2 kg's, cost of the device should not exceed Rs.4000,size of the device should be 1 feet,the device should detect,collect,dump and clean the garbage from the lake."
 
 **Use case**
 >_chart_
