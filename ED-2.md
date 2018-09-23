@@ -21,14 +21,12 @@ Concept 1
 
 
 
+
 concept 2
 * the device is controlled through WiFi controller.
 * the devices moves through steam combustion engine.
 * it uses touch sensor to detect the garbage.
 * garbage is dumped using hydraulic system.
-
-![](https://user-images.githubusercontent.com/42770807/45928442-4d097b00-bf61-11e8-8c68-bf8d12f7f5f9.jpg)
-
 
 
 
@@ -37,9 +35,7 @@ concept 3
 *the device is uses motor for its movement.
 *the device detects the garbage using touch sensor
 *the device collects the garbage using closed shafts.
-*the device dumps the garbage using hydraulic system
-
- 
+*the device dumps the garbage using hydraulic system 
 
 
 concept 4
