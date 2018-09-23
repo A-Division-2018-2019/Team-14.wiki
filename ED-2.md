@@ -38,11 +38,13 @@ concept 3
 *the device dumps the garbage using hydraulic system 
 
 
+
 concept 4
-* the device is controlled manually by a person.
+* the device is controlled with IR rays.
 *the device moves with the help of an fuel engine.
 * the device collects the garbage using a robotic hand.
 *the device dumps the garbage using a conveyor belt.
 
+![img-20180923-wa0006 1](https://user-images.githubusercontent.com/42770807/45928479-f6507100-bf61-11e8-96e2-829ee0fb07b1.jpg)
 
 
