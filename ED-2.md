@@ -60,6 +60,8 @@ concept 4
 * the device collects the garbage using a robotic hand.
 *the device dumps the garbage using a conveyor belt.
 
+![](https://user-images.githubusercontent.com/42770966/45929240-649a3100-bf6c-11e8-8841-e508f992a8bf.png)
+
 ![img-20180923-wa0006 1](https://user-images.githubusercontent.com/42770807/45928479-f6507100-bf61-11e8-96e2-829ee0fb07b1.jpg)
 
 
