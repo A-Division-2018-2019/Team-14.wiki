@@ -38,11 +38,12 @@
 
 |Function|mean 1|mean 2|mean 3|mean 4|
 |---|---|---|---|---|
-|control|Through Bluetooth|Through WiFi|Through remote|IR radiation|
-|Movement|Motor|Steam engine|Fuel engine|
-|Detect|Light sensor|visual|Touch sensor|Camera|
-|Collect|Net|Blades|Robotic arms|Shaft|
-|Dump|Hydraulic mechanism|Manually|conveyor belt|
+|control|Through Bluetooth|Through Wi-Fi |IR radiations|Radio waves|
+|Movement|Motor|Steam engine|Electric motor| Fuel engine|
+|Detect|Light sensor|Touch sensor|Camera|Manual|
+|Collect|Shaft|Blades|Robotic arms|Net|
+|Dump| Manual dumping| Hydraulic dumping|Conveyor belt| Hydraulic dumping|
+
 
 **Concept 1**
 * the device is controlled by Bluetooth controller.
