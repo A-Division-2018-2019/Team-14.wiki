@@ -46,28 +46,28 @@
 
 
 **Concept 1**
-* the device is controlled by Bluetooth controller.
-* the device mves by the action of motor and uses net to collect the garbage.
-* the device detects the garbage through light sensor, it collects everything that comes in front of it.
-* the garbage stored in the device needs to be removed manually.
+* The device is controlled by Bluetooth controller.
+* The device moves by the action of motor and uses net to collect the garbage.
+* The device detects the garbage through light sensor, it collects everything that comes in front of it.
+* The garbage stored in the device needs to be removed manually.
 
 
 
 
 **concept 2**
-* the device is controlled through WiFi controller.
-* the devices moves through steam combustion engine.
+* The device is controlled through WiFi controller.
+* The devices moves through steam combustion engine.
 * it uses touch sensor to detect the garbage.
-* garbage is dumped using hydraulic system.
+* Garbage is dumped using hydraulic system.
 
 
 
 **concept 3**
-*the device is controlled radio waved remote controller
-*the device is uses motor for its movement.
-*the device detects the garbage using touch sensor
-*the device collects the garbage using closed shafts.
-*the device dumps the garbage using hydraulic system 
+*The device is controlled radio waved remote controller
+*The device uses motor for its movement.
+*The device detects the garbage using touch sensor
+*The device collects the garbage using closed shafts.
+*The device dumps the garbage using hydraulic system 
 
 
 
