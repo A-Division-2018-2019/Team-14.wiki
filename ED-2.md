@@ -63,19 +63,19 @@
 
 
 **concept 3**
-*The device is controlled radio waved remote controller
-*The device uses motor for its movement.
-*The device detects the garbage using touch sensor
-*The device collects the garbage using closed shafts.
-*The device dumps the garbage using hydraulic system 
+* The device is controlled radio waved remote controller
+* The device uses motor for its movement.
+* The device detects the garbage using touch sensor
+* The device collects the garbage using closed shafts.
+* The device dumps the garbage using hydraulic system 
 
 
 
 **concept 4**
-* the device is controlled with IR rays.
-*the device moves with the help of an fuel engine.
-* the device collects the garbage using a robotic hand.
-*the device dumps the garbage using a conveyor belt.
+* The device is controlled with IR rays.
+* The device moves with the help of an fuel engine.
+* The device collects the garbage using a robotic hand.
+* The device dumps the garbage using a conveyor belt.
 
 **Conceptual design 1**:
 ![](https://user-images.githubusercontent.com/42770966/45929240-649a3100-bf6c-11e8-8841-e508f992a8bf.png)
