@@ -1,3 +1,5 @@
+**Schematic diagram of function tree**
+![](https://user-images.githubusercontent.com/42770966/46014342-87ebea00-c0ec-11e8-81f0-78ebcd3e76b7.png)
 #**Pug chart**
 
 |Objective|Design idea 1|Design idea 2|Design idea 3|design idea 4|
