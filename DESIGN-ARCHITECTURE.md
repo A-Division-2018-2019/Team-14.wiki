@@ -12,4 +12,5 @@
 |-Score|0|0|2|6|
 |Total|13|0|1|-18|
 
+**Geometric layout**
 ![](https://user-images.githubusercontent.com/42770966/46136501-5fd3c680-c265-11e8-8231-6764d19ee606.png)
