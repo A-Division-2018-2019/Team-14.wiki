@@ -28,10 +28,10 @@ Users   :-Manikanta Sir
 -------------------------------------------------------------------------------
 |DESIGN OBJECTIVES:-                               |
 |--------------------------------------------------|
-|1.The device must be of good quality?             |
-|2.The device must be affordable?                  |
-|3.The device should work automatically?           |
-|4.The device should include good storage facility?|
+|1.The device must be of good quality              |
+|2.The device must be affordable                   |
+|3.The device should work automatically            |
+|4.The device should include good storage facility |
 -----------------------------------------------------------------------------------
 1.1 Identify Clients Objectives:-
 
@@ -58,7 +58,7 @@ affordable and should have good storage facility".
 
 |Constraints:                                                |
 |------------------------------------------------------------|
-|1.The maximum weight of the device should be 2kg.           |
+|1.The maximum weight of the device should be 2 kg.           |
 |2.The device should clean the minimum distance of 15 feet.  |
 |3.The device must not exceed the cost of  Rs.4000.          |
 |4.The should have minimum length of 1 feet.                 |
