@@ -46,6 +46,7 @@ Battery
 1.Flow Chart
 ![image](https://user-images.githubusercontent.com/42405969/49448552-29836c00-f7ff-11e8-990f-ac7e562e0450.png)
 
+![image](https://user-images.githubusercontent.com/42770807/49452432-35732c00-f807-11e8-8160-0b50647cb6d5.png)
 
 Programming code:
 
