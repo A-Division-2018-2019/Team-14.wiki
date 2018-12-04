@@ -1,19 +1,14 @@
-Sprint 1: movement mechanism
+# Sprint 1: movement mechanism
 
-Planning phase
-
-INPUT
-
-Electricity (energy)
-
-Programming (data)
+### a) Planning phase
+Here we need to build a body which can float in the water and can be moved with android app
 
 Tasks:
 
-Major sub system is Conveyor Belt
-It is Controlled through app.
-Conveyor belt should rotate on the rollers
-Test plan is the rotation of belt and Collection of waste
+Major sub system is 
+* propellers
+* arduino  
+
 
 Output:
 
@@ -27,11 +22,16 @@ front
 
 back
 
-3d model of sub system
+### b)Flow Chart
+![image](https://user-images.githubusercontent.com/42405969/49448552-29836c00-f7ff-11e8-990f-ac7e562e0450.png)
+
+### c)Circuit diagram
+
+### d)3D model
 ![](https://user-images.githubusercontent.com/42770807/49450393-e5926600-f802-11e8-8266-b2f1d8f0b701.png)
 
  
-Circuit diagram
+
  
 
 Sprint 1: Building Phase
@@ -42,9 +42,8 @@ motor with propellers
 arduino uno
 Battery
 
-**Sprint Planning**
-1.Flow Chart
-![image](https://user-images.githubusercontent.com/42405969/49448552-29836c00-f7ff-11e8-990f-ac7e562e0450.png)
+**Sprint Building**
+
 
 ![image](https://user-images.githubusercontent.com/42770807/49452432-35732c00-f807-11e8-8160-0b50647cb6d5.png)
 
@@ -98,24 +97,6 @@ void loop() {
   {
      Serial.println("i   am   swiggy  8.0,how   can   i   help   you");
   }
-else if(readvoice == "swiggy just move" || readvoice == "move forward" || readvoice == "wiki just move" || readvoice == "ziggy just move" )
-  {
-     Serial.println("MOVING");
-     
-    digitalWrite(3, LOW);
-    digitalWrite(4, LOW);
-    digitalWrite(5, HIGH);
-    digitalWrite(6,HIGH);
-   
-    delay(1000);
-    digitalWrite(3, LOW);
-    digitalWrite(4, LOW);
-    digitalWrite(5, LOW);
-    digitalWrite(6,LOW);
-  
-    delay(100);
-  }
-
   else if(readvoice == "swiggy move forward" || readvoice == "forward" || readvoice == "ziggy move forward" ||readvoice == "wiki move forward" || readvoice == "florida")
   {
    
@@ -197,6 +178,20 @@ else if(readvoice == "swiggy just move" || readvoice == "move forward" || readvo
 
  readvoice="";}} //Reset the variable
 
+
+
+### sprint testing
+test 1:
+move front
+
+test 2:
+move back
+
+test 3:
+move left
+
+test 4:
+move right
 
 
 
