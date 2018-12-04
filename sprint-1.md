@@ -53,6 +53,7 @@ Battery
 |4|acrylic sheet|35*15 |
 |5|acrylic sheet|25*15 |
 
+### sprint model
 ![image](https://user-images.githubusercontent.com/42770807/49452432-35732c00-f807-11e8-8160-0b50647cb6d5.png)
 
 Programming code:
