@@ -10,8 +10,6 @@
 
 ![](https://user-images.githubusercontent.com/42770966/45929517-9e6d3680-bf70-11e8-8647-46f3366b7f6e.png)
 
-**Problem Definition**
-"Design a device for cleaning the garbage's from the lake,the device should be reliable, affordable and should not exceed 2 kg's, cost of the device should not exceed Rs.4000,size of the device should be 1 feet,the device should detect,collect,dump and clean the garbage from the lake."
 
 **Use case**
 >_chart_
@@ -31,8 +29,6 @@
 ||3.Display the signal|
 |collect the garbage|1.Lifting the garbage|
 ||2.store the garbage|
-|Dump the garbage|1.carrying the garbage|
-||2.Throwing the garbage|
 
 **Morphological chart**
 
@@ -41,14 +37,13 @@
 |control|Through Bluetooth|Through Wi-Fi |IR radiations|Radio waves|
 |Movement|Motor|Steam engine|Electric motor| Fuel engine|
 |Detect|Light sensor|Touch sensor|Camera|Manual|
-|Collect|Shaft|Blades|Robotic arms|Net|
-|Dump| Manual dumping| Hydraulic dumping|Conveyor belt| Hydraulic dumping|
+|Collect|suction|conveyor|Robotic arms|Net|
 
 
 **Concept 1**
 * The device is controlled by Bluetooth controller.
-* The device moves by the action of motor and uses net to collect the garbage.
-* The device detects the garbage through light sensor, it collects everything that comes in front of it.
+* The device moves by the action of motor and uses conveyor belt to collect the garbage.
+* The garbage needs to detected manually, it collects everything that comes in front of it.
 * The garbage stored in the device needs to be removed manually.
 
 
