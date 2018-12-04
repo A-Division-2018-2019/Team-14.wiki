@@ -15,4 +15,6 @@
 |Total|13|0|1|-18|
 
 **Geometric layout**
-![](https://user-images.githubusercontent.com/42770966/46136501-5fd3c680-c265-11e8-8231-6764d19ee606.png)
+
+![image](https://user-images.githubusercontent.com/42770807/49455845-dfee4d80-f80d-11e8-902c-4d8c34c6d677.png)
+
