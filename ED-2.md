@@ -73,7 +73,9 @@
 * The device dumps the garbage using a conveyor belt.
 
 **Conceptual design 1**:
-![](https://user-images.githubusercontent.com/42770966/45929240-649a3100-bf6c-11e8-8841-e508f992a8bf.png)
+
+![image](https://user-images.githubusercontent.com/42770807/49455845-dfee4d80-f80d-11e8-902c-4d8c34c6d677.png)
+
 
 **Conceptual design 2**:
 ![img-20180923-wa0006 1](https://user-images.githubusercontent.com/42770807/45928479-f6507100-bf61-11e8-96e2-829ee0fb07b1.jpg)
