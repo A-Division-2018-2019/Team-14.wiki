@@ -43,7 +43,13 @@ arduino uno
 Battery
 
 
-
+|     Sl. No.   |  Components or Parts|Quantity|
+| --- | --- | --- |
+|1|motor|2 |  
+|2|jumper wires |30|
+|3|3mm nut and bolts|20 |
+|4|acrylic sheet|35*15 |
+|5|acrylic sheet|25*15 |
 
 ![image](https://user-images.githubusercontent.com/42770807/49452432-35732c00-f807-11e8-8160-0b50647cb6d5.png)
 
