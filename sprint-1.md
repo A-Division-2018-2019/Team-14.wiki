@@ -34,7 +34,7 @@ back
 
  
 
-Sprint 1: Building Phase
+## Sprint 1: Building Phase
 Inputs:
 Sub system:
 
@@ -42,7 +42,7 @@ motor with propellers
 arduino uno
 Battery
 
-**Sprint Building**
+
 
 
 ![image](https://user-images.githubusercontent.com/42770807/49452432-35732c00-f807-11e8-8160-0b50647cb6d5.png)
