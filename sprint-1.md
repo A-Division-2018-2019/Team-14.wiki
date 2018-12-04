@@ -43,6 +43,8 @@ arduino uno
 Battery
 
 
+## Bill of materials
+
 |     Sl. No.   |  Components or Parts|Quantity|
 | --- | --- | --- |
 |1|motor|2 |  
