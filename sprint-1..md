@@ -75,7 +75,7 @@ void loop() {
   if (readvoice.length() > 0) {
     Serial.println(readvoice);
 
-  if(readvoice == "swiggy move backward" || readvoice == "back" || readvoice == "ziggy move backward" || readvoice == "wiki move backward" || readvoice == "sex")
+  if(readvoice == "swiggy move backward" || readvoice == "back" || readvoice == "ziggy move backward" || readvoice == "wiki move backward")
   {
     Serial.println("MOVING");
     digitalWrite(3,HIGH);
