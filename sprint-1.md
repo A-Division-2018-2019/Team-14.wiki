@@ -26,6 +26,8 @@ back
 ![image](https://user-images.githubusercontent.com/42405969/49448552-29836c00-f7ff-11e8-990f-ac7e562e0450.png)
 
 ### c)Circuit diagram
+![circuit io](https://user-images.githubusercontent.com/42405969/49491492-6476b580-f87a-11e8-8bf9-d754b5dd4b44.PNG)
+
 
 ### d)3D model
 ![](https://user-images.githubusercontent.com/42770807/49450393-e5926600-f802-11e8-8266-b2f1d8f0b701.png)
