@@ -76,10 +76,8 @@ should not exceed 2 kgs, cost of the device should not exceed Rs.4000,size of th
 |----------------------------------------------------|
 |1.The device cleans the garbage from the lake.      |
 |2.The device rotates in all directions(360 degrees).|
-|3.The device detects the garbage.                   |
-|4.The device collects the garbage.                  |
-|5.The device stores the garbage.                    |
-|6.The device should dump the garbage.               |
+|3.The device collects the garbage.                  |
+|4.The device stores the garbage.                    |
 
 -----------------------------------------------------------------------------------------------------------
 
