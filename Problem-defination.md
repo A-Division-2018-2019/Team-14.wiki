@@ -1,0 +1,2 @@
+"Design a device for cleaning the garbage's from the lake,The device should be Reliable,Affordable and should not exceed 2 kgs, cost of the device should not exceed Rs.4000,size of the device should be 1 feet,the device should detect,collect,store,dump and clean the garbage from the lake".
+ 
